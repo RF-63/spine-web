@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!--
+      Enger gefasst als noetig, aber nicht enger als moeglich: Skripte nur von
+      hier und von Googles Anmeldung, Netzverkehr nur zu Googles Drive- und
+      Anmeldeadressen. Damit kann die Seite ihre Notizen nirgendwo sonst
+      hinschicken, auch nicht versehentlich.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               script-src 'self' https://accounts.google.com;
+               connect-src 'self' https://www.googleapis.com https://accounts.google.com;
+               style-src 'self' 'unsafe-inline' https://accounts.google.com;
+               img-src 'self' data: blob:;
+               font-src 'self' data:;
+               frame-src https://accounts.google.com;
+               base-uri 'none';
+               object-src 'none'"
+    />
+    <title>Spine</title>
+    <script type="module" crossorigin src="./assets/index-Dji0jFgw.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/fassung-DhhLv9Q-.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BAlgGQao.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
